@@ -1,0 +1,19 @@
+# Core app & deep learning (app.py)
+fastapi
+uvicorn[standard]
+python-multipart
+torch
+torchvision
+ultralytics
+opencv-python
+Pillow
+numpy
+matplotlib
+deep-sort-realtime
+
+# Training & notebook utilities (CV.ipynb)
+pandas
+tqdm
+sahi
+ipywidgets
+kaggle

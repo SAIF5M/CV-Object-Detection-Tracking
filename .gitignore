@@ -1,0 +1,13 @@
+# Model weights (large binaries — attach via GitHub Releases)
+*.pt
+*.pth
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Kaggle API credentials
+kaggle.json
